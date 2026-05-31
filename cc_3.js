@@ -26,3 +26,9 @@ customers.push({
 customers.shift();
 customers[0].email = "Joe@email.com";
 customers[1].purchases.push("keyboard");
+
+customers.forEach(customer => {
+    console.log(
+        `${customer.name} | ${customer.email} | TotalPurchases: ${customer.purchases.length}`
+    );
+});
