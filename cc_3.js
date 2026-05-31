@@ -25,3 +25,4 @@ customers.push({
 
 customers.shift();
 customers[0].email = "Joe@email.com";
+customers[1].purchases.push("keyboard");
