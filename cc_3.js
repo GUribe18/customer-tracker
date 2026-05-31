@@ -15,3 +15,10 @@ let customers = [
         purchases: ["phone","tablet"]
     }
 ];
+
+customers.push({
+    name: "Mike Williams",
+    email: "Mikewilliams@email.com",
+    purchases: ["laptop","mouse"]
+
+});
