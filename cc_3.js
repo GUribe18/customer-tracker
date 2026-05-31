@@ -22,3 +22,5 @@ customers.push({
     purchases: ["laptop","mouse"]
 
 });
+
+customers.shift();
