@@ -24,3 +24,4 @@ customers.push({
 });
 
 customers.shift();
+customers[0].email = "Joe@email.com";
